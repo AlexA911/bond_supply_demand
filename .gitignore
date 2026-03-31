@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+data/ohlc/*.csv
+data/cot/*.csv
+data/merged/*.csv
